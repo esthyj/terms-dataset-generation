@@ -1,0 +1,17 @@
+{
+  "naxis": {
+    "faithfulness": 5.0,
+    "answer_correctness": 5.0,
+    "question_clarity": 5.0
+  },
+  "naive": {
+    "faithfulness": 5.0,
+    "answer_correctness": 5.0,
+    "question_clarity": 5.0
+  },
+  "delta": {
+    "faithfulness": 0.0,
+    "answer_correctness": 0.0,
+    "question_clarity": 0.0
+  }
+}

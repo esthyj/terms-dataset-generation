@@ -1,0 +1,37 @@
+{
+  "n_total": 10,
+  "total_cells": 3,
+  "total_docs": 5,
+  "axis_c_distribution": {
+    "운전자상해보험": "60%",
+    "하나로보험": "20%",
+    "여성 건강보험": "20%"
+  },
+  "naxis_generated": 3,
+  "naxis_passed": 2,
+  "naxis_rejected": 1,
+  "naive_generated": 3,
+  "pass_rate": 66.7,
+  "comparison": {
+    "naxis": {
+      "faithfulness": 5.0,
+      "answer_correctness": 5.0,
+      "question_clarity": 5.0
+    },
+    "naive": {
+      "faithfulness": 5.0,
+      "answer_correctness": 5.0,
+      "question_clarity": 5.0
+    },
+    "delta": {
+      "faithfulness": 0.0,
+      "answer_correctness": 0.0,
+      "question_clarity": 0.0
+    }
+  },
+  "cell_distribution": {
+    "보상 가능 여부 문의/Single-hop/운전자상해보험": 1,
+    "보상 가능 여부 문의/Multi-hop/운전자상해보험": 1,
+    "약관 해석 및 지급 기준 문의/Single-hop/운전자상해보험": 1
+  }
+}
